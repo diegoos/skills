@@ -96,11 +96,16 @@ Every skill under `skills/<name>/` ships `SKILL.md` and `agents/openai.yaml` (Ch
 │   │       ├── shapes/         # api, web, languages, cloud, llm, …
 │   │       ├── examples/       # gates, FP table, kept-vs-dropped, report-sample
 │   │       └── optional/       # OWASP map (on request)
-│   └── frontend-design-plus/   # Visual frontend: greenfield / redesign / polish
+│   ├── frontend-design-plus/   # Visual frontend: greenfield / redesign / polish
 │       ├── SKILL.md
 │       ├── README.md
 │       ├── agents/openai.yaml
 │       └── reference/          # critique, DESIGN.md spec, Operate recipes
+│   └── make-docs/              # Archived; replaced by skills/tech-docs
+│       ├── SKILL.md
+│       ├── README.md
+│       ├── agents/openai.yaml
+│       └── references/         # phases, hunters, examples, language, anti-slop, templates
 └── .opencode/                  # Optional OpenCode agents (not part of the skills contract)
     └── agents/
         ├── ask.md              # Read-only

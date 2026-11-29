@@ -10,11 +10,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - `code-review`: *new skill* for fast, single-pass, read-only code review (PRs, diffs, commits, or files) without subagents or saved reports, using `make-code` as an optional quality Floor (`metadata.version` → `0.1.0`), listed in the root `README.md`.
+- `tech-docs`: *new skill* that maintains minimal technical docs and ADRs under `docs/` with the codebase as the single source of truth (SSOT), auditing existing docs and confirming cleanup of code-duplicated docs via the harness question tool (`metadata.version` → `0.1.0`), listed in the root `README.md`.
 
 ### Changed
 
 - `make-commits`: reads branch status and repository commit conventions in one survey pass (`git status --porcelain -b` and a single `git log -10 --no-merges --format="%h %ad %s%n%b" --date=short`), removing extra `git log` and `awk` lookups.
-- `tech-docs`: renamed from `make-docs` and redesigned around a single source of truth (SSOT) so `docs/` holds only context, boundaries, ADRs, and non-obvious constraints, while auditing existing docs and confirming cleanup of code-duplicated docs via the harness question tool.
+
+### Removed
+
+- `make-docs` no longer installs (`npx skills add diegoos/skills --skill make-docs`); the files live in `deprecated/make-docs` and it is replaced by `tech-docs`.
 
 ## [0.3.0] - 2026-11-02
 

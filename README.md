@@ -31,6 +31,7 @@ Archived under `deprecated/`. A normal `npx skills add` does not install these.
 | -------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
 | [deep-security-review](deprecated/deep-security-review/) | Archived. It used to review a change for security issues, build a threat model, and rate what it finds.    |
 | [frontend-design-plus](deprecated/frontend-design-plus/) | Archived. It used to build or restyle a web page, screen, or component.                                    |
+| [make-docs](deprecated/make-docs/)                       | Archived. Replaced by [`tech-docs`](skills/tech-docs/). It used to write architecture docs and specs.      |
 
 </details>
 
