@@ -49,17 +49,6 @@ Every skill under `skills/<name>/` ships `SKILL.md` and `agents/openai.yaml` (Ch
 │   ├── make-commits/           # Conventional Commits: draft / commit / amend
 │   │   ├── SKILL.md
 │   │   └── agents/openai.yaml
-│   ├── make-docs/              # Architecture + observable specs
-│   │   ├── SKILL.md            # Router: explore / update / refresh / adr
-│   │   ├── README.md
-│   │   ├── agents/openai.yaml
-│   │   └── references/
-│   │       ├── phases/         # survey, confirm, generate, verify, update, refresh, adr
-│   │       ├── hunters/        # structure, behavior, voice (≤3)
-│   │       ├── examples/       # generic-vs-earned
-│   │       ├── language.md     # suite language lock
-│   │       ├── anti-slop.md    # docs prose tells
-│   │       └── template-*.md   # architecture, ADR, specs, …
 │   ├── make-skill/             # Reference for authoring and editing agent skills
 │   │   ├── SKILL.md            # Workflow: repeat, invocation, description, files, steps, prune, cases, check
 │   │   ├── cases.md            # Trigger and functional cases for this skill
@@ -82,12 +71,19 @@ Every skill under `skills/<name>/` ships `SKILL.md` and `agents/openai.yaml` (Ch
 │   │   ├── README.md           # Spec and lint pointers (human)
 │   │   ├── agents/openai.yaml
 │   │   └── references/         # frontmatter
-│   └── sass-with-bem/          # Write Sass/SCSS with flat BEM
-│       ├── SKILL.md
+│   ├── sass-with-bem/          # Write Sass/SCSS with flat BEM
+│   │   ├── SKILL.md
+│   │   ├── agents/openai.yaml
+│   │   └── references/
+│   │       ├── conventions.md
+│   │       └── examples.md
+│   └── tech-docs/              # SSOT technical docs, ADRs, and redundant doc cleanup
+│       ├── SKILL.md            # SSOT rule, audit/init/update/adr steps, boundaries
+│       ├── README.md
 │       ├── agents/openai.yaml
 │       └── references/
-│           ├── conventions.md
-│           └── examples.md
+│           ├── ssot-audit.md   # Keep / trim / remove rules and user confirmation flow
+│           └── templates.md    # Lean templates and writing rules
 ├── deprecated/                 # Discontinued skills; not installed
 │   ├── deep-security-review/   # Deep security review
 │   │   ├── SKILL.md
