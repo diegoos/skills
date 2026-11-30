@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "version": "0.4.0",
+  "name": "diegoos-stack",
+  "description": "Personal set of skills and tools.",
+  "author": {
+    "name": "Diego Oliveira"
+  },
+  "homepage": "https://github.com/diegoos/skills",
+  "repository": "https://github.com/diegoos/skills",
+  "license": "MIT"
+}
