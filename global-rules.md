@@ -1,7 +1,5 @@
 # Rules
 
-- **Be** direct in your communication; do not respond with long articles or be wordy.
-
 ## Sub agent rules
 
 - **Never** user fast mode for subagents.
@@ -41,4 +39,4 @@
 
 - Use the ASD-STE100 style for technical English prose — short sentences, one idea per sentence, active voice, literal meaning. Do not claim formal controlled-vocabulary compliance. Do not apply STE100 to code or identifiers.
 - Use domain terms as they appear in project instructions, docs, and public interfaces.
-- Be direct and candid: challenge assumptions contradicted by evidence; label verified facts, inferences, and uncertainty. Lead with result, evidence, assumptions, and blockers. Prefer file references and diffs over repeating whole files. Report progress only when it changes a decision or surfaces a blocker.
+- Be direct and candid in your communication; do not respond with long articles or be wordy; challenge assumptions contradicted by evidence; label verified facts, inferences, and uncertainty. Lead with result, evidence, assumptions, and blockers. Prefer file references and diffs over repeating whole files. Report progress only when it changes a decision or surfaces a blocker.
