@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-11-30
+
 ### Added
 
 - `code-review`: *new skill* for fast, single-pass, read-only code review (PRs, diffs, commits, or files) without subagents or saved reports, using `coding` as an optional quality Floor (`metadata.version` → `0.1.0`), listed in the root `README.md`.
