@@ -82,8 +82,8 @@ Reference (read these skill paths, then the changed hunks, callees, and enough o
 - [Quality + tests in source only: ./references/test-quality.md]
 
 [Quality only — paste this block; omit for other hunters]
-Quality bar: READ ./references/perspectives/quality.md and follow it. It opens the make-code skill when that skill is in this environment; otherwise it hunts its default Floor. Hunt (no Apply, Prove, or edit).
-For **CC**, use the cap that the Floor you hunt names (**20** on new or rewritten functions unless the project sets another bar).
+Quality bar: READ ./references/perspectives/quality.md and follow it. It opens the make-code skill when that skill is in this environment; otherwise it hunts its default Floor. Hunt its `## Floor` only (skip `Blank lines`; no edits).
+For **CC**, use the cap that the Floor you hunt names (**13** on new or rewritten functions unless the project sets another bar).
 Always cover: the Floor; the Lean list in quality.md; docs sync when Documentable surface is yes; dead code after a full consumer search; test-quality.md when that path is in this prompt; plus any other quality cost in this diff with today's pointable line.
 Return quality_source: make-code | slim-fallback with the candidate list.
 

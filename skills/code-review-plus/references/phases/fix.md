@@ -42,7 +42,7 @@ Dead Code and Test quality "removable" stay ask-before-delete; they are not in *
 
 Before the Apply loop: if the make-code skill is available in this environment, READ it once and set **fix source** `make-code`. Else set **fix source** `slim-fallback`.
 
-When **fix source** is `make-code`, each target finding is one make-code request: the `file:line`, the break path, **Must NOT change**, `regression_risk`, and the suggested fix as a hint. make-code applies its rules to that slice and picks the smallest fix. The Apply loop rules and the **fix acceptance gate** still bind. Skip make-code's `Reply` step per finding: do not end the turn after a finding. Keep its skipped and risk lines, and fold them into the fix summary, one line per finding.
+When **fix source** is `make-code`, each target finding is one make-code request: the `file:line`, the break path, **Must NOT change**, `regression_risk`, and the suggested fix as a hint. make-code applies its rules to that slice and picks the smallest fix. The Apply loop rules and the **fix acceptance gate** still bind. Skip make-code's `Reply` step per finding: do not end the turn after a finding. Keep its skipped, assumption, and risk lines, and fold them into the fix summary, one line per finding.
 
 When **fix source** is `slim-fallback`, step 2 of the Apply loop uses **Clean fix**.
 

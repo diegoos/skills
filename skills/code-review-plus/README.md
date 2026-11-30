@@ -87,5 +87,5 @@ The next review reads those files and runs as delta when a prior HEAD exists. Fi
 - [`references/perspectives/`](references/perspectives/): the five hunters (`quality.md` is the Quality entry point and holds the default Floor)
 - [`references/shapes/`](references/shapes/): optional stack overlays
 - [`references/test-quality.md`](references/test-quality.md): tests already in the diff (Quality)
-- [`references/complexity.md`](references/complexity.md): cyclomatic vs cognitive load, YAGNI, CC Floor cap 20 (orchestrator, Pass B)
+- [`references/complexity.md`](references/complexity.md): cyclomatic vs cognitive load, YAGNI, CC Floor cap 13 (orchestrator, Pass B)
 - [`references/templates/report.md`](references/templates/report.md): report skeleton
