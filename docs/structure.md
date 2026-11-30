@@ -10,6 +10,9 @@ Every skill under `skills/<name>/` ships `SKILL.md` and `agents/openai.yaml` (Ch
 ├── README.md
 ├── docs/
 │   └── structure.md        # This layout
+├── scripts/
+│   ├── README.md           # Local helper scripts
+│   └── sync-skills.sh      # Copies skills/ to ~/.agents/skills and prunes legacy ones
 ├── skills/
 │   ├── write-great-instructions/ # Writing guide for harness instruction files
 │   │   ├── SKILL.md            # Principles, floor, how to write an edit
