@@ -20,7 +20,7 @@ metadata:
 
 **Terms:** a hunter reviews one perspective. The `pipeline` field and the report's `Perspective` column name the hunter.
 
-**Reference budget:** Open a phase file when that phase starts. Hunter load: **1** perspective + **0 or 1** shape. Quality bar, shapes, and orchestrator-only paths: `./references/phases/dispatch.md`. Fix reads `make-code` when that skill is in the environment. Paths in references resolve from the skill folder.
+**Reference budget:** Open a phase file when that phase starts. Hunter load: **1** perspective + **0 or 1** shape. Quality bar, shapes, and orchestrator-only paths: `./references/phases/dispatch.md`. Fix reads `coding` when that skill is in the environment. Paths in references resolve from the skill folder.
 
 ## Commands
 
@@ -90,9 +90,9 @@ Done for each phase is the completion criterion in its READ file. Open the next 
 
 ## Skill links
 
-When suggesting `make-code`, include that GitHub URL. Catalog only when naming the collection.
+When suggesting `coding`, include that GitHub URL. Catalog only when naming the collection.
 
 | Skill                  | URL                                                                        |
 | ---------------------- | -------------------------------------------------------------------------- |
-| make-code              | <https://github.com/diegoos/skills/tree/main/skills/make-code>             |
+| coding                 | <https://github.com/diegoos/skills/tree/main/skills/coding>                |
 | catalog                | <https://github.com/diegoos/skills/tree/main/skills>                       |

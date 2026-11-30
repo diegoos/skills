@@ -1,6 +1,6 @@
 # Hunter — Quality
 
-If `make-code` is in this environment, READ it once and hunt its `## Floor` (review only, skip `Blank lines`, no edits), and return `quality_source: make-code`. Otherwise hunt the default Floor below and return `quality_source: slim-fallback`. Hunt **Lean** in both cases. **CC** cap is **13** unless the project sets another bar (`./references/complexity.md`).
+If `coding` is in this environment, READ it once and hunt its `## Floor` (review only, skip `Blank lines`, no edits), and return `quality_source: coding`. Otherwise hunt the default Floor below and return `quality_source: slim-fallback`. Hunt **Lean** in both cases. **CC** cap is **13** unless the project sets another bar (`./references/complexity.md`).
 
 **KISS** is the path. **DRY** is one representation, earned. **YAGNI** is the stop. **CC** is the local ceiling. **Match** and **Intent over fewest** decide naming and extract. **Lean** is the code this diff did not need to write.
 

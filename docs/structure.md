@@ -37,15 +37,15 @@ Every skill under `skills/<name>/` ships `SKILL.md` and `agents/openai.yaml` (Ch
 │   │       ├── dependency-review.md
 │   │       ├── remedies.md
 │   │       └── templates/      # final report
+│   ├── coding/                 # Least new code: scope, reuse order, check, Floor
+│   │   ├── README.md           # Human: reuse order, check, floor, files
+│   │   ├── SKILL.md
+│   │   └── agents/openai.yaml
 │   ├── make-changelog/         # CHANGELOG.md: init / update / bump
 │   │   ├── SKILL.md
 │   │   ├── agents/openai.yaml
 │   │   └── references/
 │   │       └── standing.md     # Block for AGENTS.md / CLAUDE.md
-│   ├── make-code/              # Least new code: scope, reuse order, check, Floor
-│   │   ├── README.md           # Human: reuse order, check, floor, files
-│   │   ├── SKILL.md
-│   │   └── agents/openai.yaml
 │   ├── make-commits/           # Conventional Commits: draft / commit / amend
 │   │   ├── SKILL.md
 │   │   └── agents/openai.yaml

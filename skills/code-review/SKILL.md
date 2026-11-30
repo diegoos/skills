@@ -63,13 +63,13 @@ Review the changed code in one pass across all five axes. Flag pre-existing code
 
 - **Correctness:** logic errors, off-by-one mistakes, null/undefined access, race conditions, state inconsistencies, swallowed errors or wrong error contracts, unhandled edge cases, and missing tests for non-trivial behavior changes (trivial getters and reexports need none).
 - **Security:** follow Context → Compare → Trace. Map existing project controls (auth, session, authz, validation, encoding, query builders), find where the diff skips or weakens them, and trace untrusted input (user, external API, LLM) from entry to sink across privilege boundaries. AuthN alone never proves AuthZ (verify owner or tenant scope).
-- **Quality (`make-code` auxiliary):** when the `make-code` skill is available in this environment, read its `## Floor` once (review only, skip `Blank lines`) and set `Quality: make-code`. When `make-code` is absent, set `Quality: slim-fallback` and check this slim Floor: **KISS** (simplest working path), **DRY** (extract on second real duplicate that must change together), **YAGNI** (single-implementation interfaces, pass-through wrappers, unused options or flags, dead branches), **CC** (cap **13** on new or rewritten functions unless the project sets another bar; nesting ≥3 or an unclear happy path is a readability signal), **Match** (follow neighbor naming, errors, imports, and shape), and **Lean** (reuse in-repo helpers, stdlib, or installed deps instead of re-implementing).
+- **Quality (`coding` auxiliary):** when the `coding` skill is available in this environment, read its `## Floor` once (review only, skip `Blank lines`) and set `Quality: coding`. When `coding` is absent, set `Quality: slim-fallback` and check this slim Floor: **KISS** (simplest working path), **DRY** (extract on second real duplicate that must change together), **YAGNI** (single-implementation interfaces, pass-through wrappers, unused options or flags, dead branches), **CC** (cap **13** on new or rewritten functions unless the project sets another bar; nesting ≥3 or an unclear happy path is a readability signal), **Match** (follow neighbor naming, errors, imports, and shape), and **Lean** (reuse in-repo helpers, stdlib, or installed deps instead of re-implementing).
 - **Architecture:** broken module boundaries, feature logic placed in shared modules, refactors that relocate complexity without reducing concepts, and fragile type boundaries (`any`, unchecked casts, silent fallbacks). Name a concrete structural move in the fix.
 - **Performance:** clear hot-path or production-scale costs visible in the diff today (unbounded work, per-item I/O in loops, missing pagination, blocking sync I/O on request paths, UI render churn, or unsafe caches).
 
 When the diff touches auth, untrusted input sinks, LLM calls, database queries, caching, UI rendering hot paths, or dependency manifests/lockfiles, or when a candidate looks like a borderline false positive, read [`references/checklists.md`](references/checklists.md) for surface cues alongside your own judgment.
 
-**Done when:** every modified file has been checked across all five axes, `references/checklists.md` was read if its condition held, `Quality` (`make-code` or `slim-fallback`) is set, and each candidate records `file:line`, `Perspective`, concrete break/exploit/cost path today, minimal local fix, and `regression_risk` (an empty list is valid).
+**Done when:** every modified file has been checked across all five axes, `references/checklists.md` was read if its condition held, `Quality` (`coding` or `slim-fallback`) is set, and each candidate records `file:line`, `Perspective`, concrete break/exploit/cost path today, minimal local fix, and `regression_risk` (an empty list is valid).
 
 ### 3. Self-verify (high-signal filter)
 
@@ -98,7 +98,7 @@ Emit the template below in order. Keep the English headings; write section prose
 
 Must NOT change: [concrete APIs, contracts, UX, callers from Step 1]
 
-Run: single-pass · Source: [PR/commit/branch/uncommitted/files/inline] · Sizing: small | medium | large · Quality: make-code | slim-fallback · Checks: ran … | not run …
+Run: single-pass · Source: [PR/commit/branch/uncommitted/files/inline] · Sizing: small | medium | large · Quality: coding | slim-fallback · Checks: ran … | not run …
 
 ### Findings Overview
 
@@ -128,7 +128,7 @@ Run: single-pass · Source: [PR/commit/branch/uncommitted/files/inline] · Sizin
 
 [When Oversized: yes, ask to split the change before further review rounds.]
 
-[When Quality: slim-fallback] make-code was not in this environment; Quality used the built-in Floor. <https://github.com/diegoos/skills/tree/main/skills/make-code>
+[When Quality: slim-fallback] coding was not in this environment; Quality used the built-in Floor. <https://github.com/diegoos/skills/tree/main/skills/coding>
 ```
 
 **Done when:** the reply emits `## Review Summary`, `### Findings Overview` (6 columns), every non-empty detail section, and `### Verdict` matching Step 3's counts, with all repository files untouched.

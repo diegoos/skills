@@ -1,4 +1,4 @@
-# Make code
+# Coding
 
 Makes the code change you ask for with as little new code as possible. It uses what your project already has, adds nothing you did not ask for, and still updates every place the change touches.
 
@@ -37,7 +37,7 @@ A shortcut with a known limit gets a `ceiling: <limit>; upgrade: <path>` comment
 ## Install
 
 ```bash
-npx skills add diegoos/skills --skill make-code
+npx skills add diegoos/skills --skill coding
 ```
 
 Then ask in plain language, for example "Add an endpoint that lists orders". The [root README](../../README.md) has more examples.
