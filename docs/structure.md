@@ -87,30 +87,29 @@ Every skill under `skills/<name>/` ships `SKILL.md` and `agents/openai.yaml` (Ch
 │       └── references/
 │           ├── ssot-audit.md   # Keep / trim / remove rules and user confirmation flow
 │           └── templates.md    # Lean templates and writing rules
-├── deprecated/                 # Discontinued skills; not installed
-│   ├── deep-security-review/   # Deep security review
-│   │   ├── SKILL.md
-│   │   ├── README.md           # Human: commands, flow, vs code-review-plus
-│   │   ├── agents/openai.yaml
-│   │   └── references/
-│   │       ├── phases/         # plan, hunt, verify-and-synthesize, fix
-│   │       ├── templates/      # final report
-│   │       ├── domains/        # authz, injection, secrets, infra, business-llm
-│   │       ├── shapes/         # api, web, languages, cloud, llm, …
-│   │       ├── examples/       # gates, FP table, kept-vs-dropped, report-sample
-│   │       └── optional/       # OWASP map (on request)
-│   ├── frontend-design-plus/   # Visual frontend: greenfield / redesign / polish
-│       ├── SKILL.md
-│       ├── README.md
-│       ├── agents/openai.yaml
-│       └── reference/          # critique, DESIGN.md spec, Operate recipes
-│   └── make-docs/              # Archived; replaced by skills/tech-docs
-│       ├── SKILL.md
-│       ├── README.md
-│       ├── agents/openai.yaml
-│       └── references/         # phases, hunters, examples, language, anti-slop, templates
-└── .opencode/                  # Optional OpenCode agents (not part of the skills contract)
-    └── agents/
+└── deprecated/                 # Discontinued skills and agents; not installed
+    ├── deep-security-review/   # Deep security review
+    │   ├── SKILL.md
+    │   ├── README.md           # Human: commands, flow, vs code-review-plus
+    │   ├── agents/openai.yaml
+    │   └── references/
+    │       ├── phases/         # plan, hunt, verify-and-synthesize, fix
+    │       ├── templates/      # final report
+    │       ├── domains/        # authz, injection, secrets, infra, business-llm
+    │       ├── shapes/         # api, web, languages, cloud, llm, …
+    │       ├── examples/       # gates, FP table, kept-vs-dropped, report-sample
+    │       └── optional/       # OWASP map (on request)
+    ├── frontend-design-plus/   # Visual frontend: greenfield / redesign / polish
+    │   ├── SKILL.md
+    │   ├── README.md
+    │   ├── agents/openai.yaml
+    │   └── reference/          # critique, DESIGN.md spec, Operate recipes
+    ├── make-docs/              # Archived; replaced by skills/tech-docs
+    │   ├── SKILL.md
+    │   ├── README.md
+    │   ├── agents/openai.yaml
+    │   └── references/         # phases, hunters, examples, language, anti-slop, templates
+    └── opencode-agents/        # Archived OpenCode agents (previously .opencode/agents/)
         ├── ask.md              # Read-only
         └── reviewer.md         # Single-pass review
 ```

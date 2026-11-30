@@ -21,6 +21,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 
 - `make-docs` no longer installs (`npx skills add diegoos/skills --skill make-docs`); the files live in `deprecated/make-docs` and it is replaced by `tech-docs`.
+- `.opencode/agents/` (`ask`, `reviewer`) moved to `deprecated/opencode-agents`.
 
 ## [0.3.0] - 2026-11-02
 

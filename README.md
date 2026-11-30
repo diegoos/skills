@@ -33,6 +33,8 @@ Archived under `deprecated/`. A normal `npx skills add` does not install these.
 | [frontend-design-plus](deprecated/frontend-design-plus/) | Archived. It used to build or restyle a web page, screen, or component.                                    |
 | [make-docs](deprecated/make-docs/)                       | Archived. Replaced by [`tech-docs`](skills/tech-docs/). It used to write architecture docs and specs.      |
 
+Archived OpenCode agents (`ask`, `reviewer`) live in [deprecated/opencode-agents/](deprecated/opencode-agents/).
+
 </details>
 
 ## Quickstart
@@ -101,12 +103,3 @@ Harnesses also accept forms like `/tech-docs audit`.
 [global-rules.md](global-rules.md) is a short defaults file the agent always loads: direct replies, the same model for subagents, prose kept on one line, a preference for `rg` and `fd`, a stop when blocked, limits on git, secrets, and production, conventional commits, and candid output in STE100 style.
 
 The same rules can live in `~/.codex/AGENTS.md` for Codex, `~/.claude/CLAUDE.md` for Claude, `~/.config/opencode/AGENTS.md` for OpenCode, or `~/.cursor/rules/agent-rules.md` for Cursor.
-
-## Custom OpenCode agents
-
-Optional agents under `.opencode/agents/`, separate from the skills install.
-
-| Agent      | Role                                                                                                             |
-| ---------- | ---------------------------------------------------------------------------------------------------------------- |
-| `ask`      | Read-only conversation and code analysis, without file edits, bash, or subagents.                                |
-| `reviewer` | Single-pass review of findings worth acting on. Complements `code-review-plus` (parallel multi-pipeline review). |
