@@ -10,7 +10,7 @@ CC = decision points + 1. Count `if`, `elif` / `else if`, loops, `case`, `catch`
 
 Tools disagree on `switch` (classic: +1 per `case`; modified / Cognitive Complexity: +1 for the whole `switch`). Cite the tool. Eye count: classic, and say so.
 
-CC is a lower bound on basis-path tests and a hotspot rank. Keep on load or cap, with a named remedy. Floor cap is **20** on new or rewritten functions unless the project sets another bar.
+CC is a lower bound on basis-path tests and a hotspot rank. Keep on load or cap, with a named remedy. Floor cap is **13** on new or rewritten functions unless the project sets another bar.
 
 ## Cognitive load vs CC
 
@@ -22,15 +22,15 @@ Guard clauses and early returns flatten nesting. They are a remedy. A higher CC 
 
 | Situation                                                                                                                         | Action                                                                 |
 | --------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
-| CC ≤ 20, nesting < 3, and readable                                                                                                | Skip CC                                                                |
+| CC ≤ 13, nesting < 3, and readable                                                                                                | Skip CC                                                                |
 | New or substantially rewritten function, hard to follow, **and** nesting ≥3 in the same function                                  | Keep as maintainability; name a remedy                                 |
-| Diff **increased** nesting or mixed booleans, even if CC stays ≤ 20                                                               | Keep on the readability signal                                         |
-| CC > 20 on touched new/rewritten code                                                                                             | Keep; ask for a local split, table, or tests — not a wholesale rewrite |
+| Diff **increased** nesting or mixed booleans, even if CC stays ≤ 13                                                               | Keep on the readability signal                                         |
+| CC > 13 on touched new/rewritten code                                                                                             | Keep; ask for a local split, table, or tests — not a wholesale rewrite |
 | Linear long function; flat `switch` dispatch; table-driven / input validation; Go `if err != nil` series; generated state machine | Drop the complexity candidate                                          |
 | High-CC legacy the diff barely touched                                                                                            | Drop (new-code gate)                                                   |
 | Score with no comprehension win today                                                                                             | Drop or P3 nit                                                         |
 
-One primary signal per `file:line` (nesting, size, or CC). Project threshold, if present, replaces the cap-20 row. Cap **20** on new or rewritten functions unless the project sets another bar.
+One primary signal per `file:line` (nesting, size, or CC). Project threshold, if present, replaces the cap-13 row. Cap **13** on new or rewritten functions unless the project sets another bar.
 
 ## Anti-gaming
 

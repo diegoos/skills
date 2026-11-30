@@ -9,11 +9,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- `code-review`: *new skill* for fast, single-pass, read-only code review (PRs, diffs, commits, or files) without subagents or saved reports, using `make-code` as an optional quality Floor (`metadata.version` → `0.1.0`), listed in the root `README.md`.
+- `code-review`: *new skill* for fast, single-pass, read-only code review (PRs, diffs, commits, or files) without subagents or saved reports, using `coding` as an optional quality Floor (`metadata.version` → `0.1.0`), listed in the root `README.md`.
 - `tech-docs`: *new skill* that maintains minimal technical docs and ADRs under `docs/` with the codebase as the single source of truth (SSOT), auditing existing docs and confirming cleanup of code-duplicated docs via the harness question tool (`metadata.version` → `0.1.0`), listed in the root `README.md`.
 
 ### Changed
 
+- `coding`: renamed from `make-code`, lowers the default cyclomatic complexity cap to 13 (with nesting ≥ 3 or an unclear happy path as a readability signal), narrows DRY extraction to duplicates that must change together, keeps decision logic separate from I/O when that avoids mocks, runs the new test or self-check when the environment allows, trims the `Blank lines` examples while deferring to configured formatters, and adds non-blocking **Done when** criteria and assumption/pre-existing-failure reporting (`metadata.version` → `1.0.0`).
+- `code-review` and `code-review-plus`: sync the default cyclomatic complexity Floor cap to 13 and DRY criteria to match `coding`, skip `Blank lines` during read-only reviews, drop stale `Apply`/`Prove` references, and carry `coding` assumptions into the fix summary.
 - `make-commits`: reads branch status and repository commit conventions in one survey pass (`git status --porcelain -b` and a single `git log -10 --no-merges --format="%h %ad %s%n%b" --date=short`), removing extra `git log` and `awk` lookups.
 
 ### Removed

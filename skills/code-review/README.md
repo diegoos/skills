@@ -17,7 +17,7 @@ User-invoked only (`disable-model-invocation: true`). Call by name:
 ## How it works
 
 1. **Resolve scope and context** — resolves the target diff, reads the full modified files (not just hunks), loads repo instructions (`AGENTS.md` / `CLAUDE.md`), and establishes intent and `Must NOT change`.
-2. **Single-pass hunt** — reviews the diff across five axes: Correctness, Security, Quality, Architecture, and Performance. For Quality, it reads `make-code` when installed in the environment (`quality source: make-code`), or falls back to a built-in slim Floor (`quality source: slim-fallback`). When the diff touches security, performance, dependencies, or borderline cases, it consults `references/checklists.md` as a lightweight guide.
+2. **Single-pass hunt** — reviews the diff across five axes: Correctness, Security, Quality, Architecture, and Performance. For Quality, it reads `coding` when installed in the environment (`quality source: coding`), or falls back to a built-in slim Floor (`quality source: slim-fallback`). When the diff touches security, performance, dependencies, or borderline cases, it consults `references/checklists.md` as a lightweight guide.
 3. **Self-verify** — re-checks every candidate against callers, middleware, guards, and tests to cut false positives. `P0` and `P1` require proven evidence at a pointable `file:line`.
 4. **Emit report** — outputs the same structured report as `code-review-plus` (Summary, 6-column Findings Overview table, P0–P3 sections, Dead Code, What Looks Good, and Verdict), without persistence or fix commands.
 

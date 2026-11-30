@@ -1,5 +1,5 @@
 interface:
-  display_name: "Make Code"
+  display_name: "Coding"
   short_description: "Write or change code with the least new code"
 
 policy:

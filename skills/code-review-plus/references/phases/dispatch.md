@@ -1,6 +1,6 @@
 # Phase 2 — Dispatch
 
-Dispatch each name in Phase 1 `Pipelines`, one prompt per name. Orchestrator builds prompts; each hunter receives exactly one perspective and optionally one shape. Quality reads `./references/perspectives/quality.md`, which opens `make-code` when that skill is installed; the orchestrator does not detect it.
+Dispatch each name in Phase 1 `Pipelines`, one prompt per name. Orchestrator builds prompts; each hunter receives exactly one perspective and optionally one shape. Quality reads `./references/perspectives/quality.md`, which opens `coding` when that skill is installed; the orchestrator does not detect it.
 
 Same model as the orchestrator. Hunters return CandidateFinding lists. Project lint / complexity / test commands that do not write are allowed. One hunter per perspective.
 
@@ -82,10 +82,10 @@ Reference (read these skill paths, then the changed hunks, callees, and enough o
 - [Quality + tests in source only: ./references/test-quality.md]
 
 [Quality only — paste this block; omit for other hunters]
-Quality bar: READ ./references/perspectives/quality.md and follow it. It opens the make-code skill when that skill is in this environment; otherwise it hunts its default Floor. Hunt (no Apply, Prove, or edit).
-For **CC**, use the cap that the Floor you hunt names (**20** on new or rewritten functions unless the project sets another bar).
+Quality bar: READ ./references/perspectives/quality.md and follow it. It opens the coding skill when that skill is in this environment; otherwise it hunts its default Floor. Hunt its `## Floor` only (skip `Blank lines`; no edits).
+For **CC**, use the cap that the Floor you hunt names (**13** on new or rewritten functions unless the project sets another bar).
 Always cover: the Floor; the Lean list in quality.md; docs sync when Documentable surface is yes; dead code after a full consumer search; test-quality.md when that path is in this prompt; plus any other quality cost in this diff with today's pointable line.
-Return quality_source: make-code | slim-fallback with the candidate list.
+Return quality_source: coding | slim-fallback with the candidate list.
 
 Cover the **floor**. Also emit other issues in this hunter's scope when today's cost is pointable at file:line. A clear issue whose owner hunter is not in Pipelines: report it with pipeline set to that owner; do not hunt for more. Isolated: yes → only a P0/P1-level break. An empty list is valid when this hunter found nothing.
 suggested_fix is minimal and local when possible. regression_risk names each caller, contract, or test the fix can break, or none after you checked.
@@ -100,7 +100,7 @@ Return CandidateFinding list (YAML or bullets):
 - evidence_level: proven | likely
 - suggested_fix: minimal, local when possible
 - regression_risk: callers / contracts / tests / what-must-not-change that the fix could touch
-- [Quality only] quality_source: make-code | slim-fallback
+- [Quality only] quality_source: coding | slim-fallback
 
 From this skill, read only the paths listed above. Read any project file you need (code, docs, AGENTS.md, security notes).
 Leave P0–P3 to synthesize.
@@ -125,7 +125,7 @@ regression_risk: Error response shape for this route; existing happy-path tests
 
 ## Orchestrator-only refs (not hunter paths)
 
-Hunters receive only the prompt template paths (Quality also may open `make-code` from the environment). Open these in the named phase:
+Hunters receive only the prompt template paths (Quality also may open `coding` from the environment). Open these in the named phase:
 
 - `./references/dependency-review.md` during Phase 3 when Phase 1 marked lockfile in source (gate in synthesize.md)
 - `./references/remedies.md` during Phase 3 when a kept finding is structural. Name the move from that file on `suggested_fix`
@@ -136,4 +136,4 @@ Hunters receive only the prompt template paths (Quality also may open `make-code
 
 ## Completion criterion
 
-Every name in Phase 1 `Pipelines` has returned (an empty CandidateFinding list is valid when that pipeline found nothing). Each candidate includes `location`, `exploit_or_break_path`, and `evidence_level` (`proven` or `likely`). When Quality ran, the return includes `quality_source: make-code | slim-fallback`. Record which pipelines ran and which shapes were attached for the report summary. Serial fallback with two or more pipelines: the compact carry list holds every finished pipeline before the next hunt starts.
+Every name in Phase 1 `Pipelines` has returned (an empty CandidateFinding list is valid when that pipeline found nothing). Each candidate includes `location`, `exploit_or_break_path`, and `evidence_level` (`proven` or `likely`). When Quality ran, the return includes `quality_source: coding | slim-fallback`. Record which pipelines ran and which shapes were attached for the report summary. Serial fallback with two or more pipelines: the compact carry list holds every finished pipeline before the next hunt starts.
