@@ -1,7 +1,7 @@
 ---
 name: tech-docs
 description: >-
-  Maintains technical documentation under `docs/` with the codebase as the single source of truth (SSOT). Use when the user asks to document a codebase, create or update technical or architecture docs, record an ADR or architecture decision, or audit and clean redundant docs that duplicate code. Skip when the task is an agent instruction file (`AGENTS.md`, `CLAUDE.md`), a changelog, a skill (`SKILL.md`), Markdown formatting or linting, application code, or marketing copy.
+  Maintains technical documentation under `docs/` with the codebase as the single source of truth (SSOT). Use when the user asks to document a codebase, create or update technical or architecture docs, record an ADR or architecture decision, or audit and clean redundant docs that duplicate code. Skip when the task is an agent instruction file (`AGENTS.md`, `CLAUDE.md`), a changelog, a skill (`SKILL.md`), Markdown formatting or linting, only rewriting or simplifying prose style, application code, or marketing copy.
 metadata:
   version: 0.1.1
   author: "Diego Oliveira"
