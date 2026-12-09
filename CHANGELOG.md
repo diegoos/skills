@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `tech-writing`: *new skill* that writes, rewrites, or reviews technical prose in a direct, controlled style based on ASD-STE100 for English and PTS for Brazilian Portuguese (`metadata.version` → `0.1.0`), listed in the root `README.md`.
+
+### Changed
+
+- `tech-docs`: skips tasks that only rewrite or simplify prose style, and uses `tech-writing` (with a concise fallback when absent) for technical prose in `docs/`.
+
 ## [0.4.0] - 2026-11-30
 
 ### Added
