@@ -130,7 +130,7 @@ Rhythm and clarity:
 Staging instead of stating:
 
 - "Not X but Y" contrasts where nobody claimed X, including split forms ("This does not mean X. It means Y.") and clipped tails ("..., no guessing"). State Y directly. Keep a contrast only when the negative half corrects a real misconception or carries real information.
-- One-line closers that repeat the paragraph, dramatic fragments ("No lock-in. No boilerplate."), and sentences that restate what an example just showed. Cut them unless they add a new fact or consequence.
+- One-line closers that repeat the paragraph, dramatic fragments ("No lock-in. No boilerplate."), sentences that restate what an example just showed, and list items that all end with a repetitive mini-conclusion ("..., ensuring safety"). Cut them unless they add a new fact or consequence.
 - Sayings that sound deep ("the real question is", "at its core", "what really matters", "X becomes a trap"). Replace with the concrete claim.
 - Staged openers and throat-clearing before the point. State the point.
 - Arguing with no one ("This isn't mainly about...", "To be clear", "A tempting approach would be...", "You might think... but..."). Cut the strawman; keep an objection only when the source attributes it or a reader would actually weigh it.

@@ -93,6 +93,7 @@ English words and phrases for the patterns in [Human pass](../general.md#human-p
 | In summary, In conclusion, Overall (as a closer) | Remove the closer. End on the last fact or step. |
 | crucial, pivotal, seamless, robust (figurative), delve, showcase, landscape (abstract) | Use the plain word or the measurable fact. |
 | streamline, empower, enhance, unlock, comprehensive, holistic, key (vague adjective), at scale (without numbers), efficiently (vague) | Apply the empty-claim test: cut it, or state the measurable effect. |
+| readiness (abstract noun outside operational readiness or health probes) | Name the concrete state or behavior (rendering, loading, availability, or "ready"). |
 | The following steps explain, Below is an example of, This command runs (when obvious) | Remove the filler lead-in or obvious narration. |
 | serves as, stands as, boasts, features (as "has") | is, has |
 | the real question is, at its core, what really matters, X becomes a trap | Replace with the concrete claim. |
