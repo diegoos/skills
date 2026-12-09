@@ -1,0 +1,6 @@
+interface:
+  display_name: "Tech Writing"
+  short_description: "Write, rewrite, or review technical prose in a direct style"
+
+policy:
+  allow_implicit_invocation: true

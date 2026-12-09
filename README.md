@@ -19,6 +19,7 @@ Notable changes live in [CHANGELOG.md](CHANGELOG.md).
 | [markdown-writer](skills/markdown-writer/)                   | Writes Markdown that people can scan and an agent can parse.                                                                   |
 | [sass-with-bem](skills/sass-with-bem/)                       | Writes Sass/SCSS so each component rule compiles to one BEM class.                                                             |
 | [tech-docs](skills/tech-docs/)                               | Writes minimal technical docs and ADRs without duplicating the code, and confirms cleanup of redundant docs.                   |
+| [tech-writing](skills/tech-writing/)                         | Writes, rewrites, or reviews technical prose in a direct, controlled style in English or Brazilian Portuguese.                 |
 
 The agent follows each skill's `SKILL.md`. Some skills also include a `README.md` for people, a `PATTERNS.md`, or templates under `references/`.
 
@@ -78,6 +79,8 @@ Some skills start from what you ask:
 "Fix the formatting in this README"              → markdown-writer
 "Add a Makefile for docker and lint"             → makefile-expert (write, glue)
 "Review this Makefile for make -j"               → makefile-expert (review, compile)
+"Rewrite this runbook to be clearer and direct"  → tech-writing
+"Review this README for plain technical prose"   → tech-writing
 ```
 
 User-invoked only (`disable-model-invocation`). Call by name:
