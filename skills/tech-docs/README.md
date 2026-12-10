@@ -1,6 +1,6 @@
 # tech-docs
 
-Writes and trims technical documentation under `docs/` while keeping the codebase as the single source of truth (SSOT).
+Writes and trims clean technical documentation ("clean docs") under `docs/` — documenting only what is necessary while keeping the codebase as the single source of truth (SSOT).
 
 Works for services, CLIs, libraries, workers, and monorepos.
 
@@ -15,7 +15,7 @@ Documentation that restates code, endpoints, schemas, file trees, or test-covere
 
 | Mode | When |
 | ---- | ---- |
-| `audit` | Existing docs overlap with code; flags redundant docs and asks before removing or trimming them |
+| `audit` | Existing docs overlap with code; flags redundant docs, hack excuses, and enforcement candidates, and asks before removing or trimming them |
 | `init` | No `docs/` exists; surveys the codebase and creates only the earned SSOT files |
 | `update` | Syncs existing `docs/` after architectural or boundary changes |
 | `adr` | Records one architecture decision under `docs/decisions/` |
