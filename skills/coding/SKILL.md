@@ -66,7 +66,7 @@ Check every applicable rule below against all added or rewritten lines.
 
 **Match.** Follow the naming, errors, imports, function shape, and layers of the convention and the neighbor. The project wins over a preference, except **Blank lines**.
 
-**Comments.** Put a fact in a name when it fits (`isRetryableStatus`, `items.filter(isRetryableStatus)`). Comment only the why that the code cannot show, in one line. A function whose name does not carry its contract gets one short doc comment in the form of a documented neighbor.
+**Comments.** Put a fact in a name when it fits (`isRetryableStatus`, `items.filter(isRetryableStatus)`). Comment only the local why that the code cannot show, in one line; a cross-cutting or architectural decision belongs in an ADR (note it in **Reply** if none exists), not a block comment. On touched code, delete tautological and stale comments, and never write an excuse comment to justify a hack (fix the root cause when in scope, or flag the hack in **Reply** instead of propagating it). A function whose name does not carry its contract gets one short doc comment in the form of a documented neighbor.
 
 **Blank lines.** On every line you add or rewrite, put one blank line before an `if`, a loop, a `switch`, a `try`, or a callback call that follows a declaration or assignment; before a `return` or `throw` that follows another statement in its block; and after a closed block (a `}` or the end of an indented body) or a run of inline `if`s. Inline `if`s of the same kind stay adjacent. Unless a configured formatter rewrites spacing, apply this even in a file that omits these blank lines, and leave untouched lines as they are.
 

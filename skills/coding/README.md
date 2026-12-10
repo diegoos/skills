@@ -17,7 +17,7 @@ Use it for any code edit: a new feature, a bug fix, a refactor, or a slow path. 
 - KISS, DRY, and YAGNI: the simplest path, one place for each decision, and nothing built for later, such as an interface with one implementation, a wrapper that only passes calls through, or an option nobody uses.
 - New or rewritten functions stay at a cyclomatic complexity of 13 or less, unless your project sets its own limit, and nesting of 3 or more or an unclear happy path still triggers simplification.
 - The code follows the naming, errors, imports, and structure of the code around it.
-- Comments explain only the why that the code cannot show.
+- Comments explain only the local why that the code cannot show; touched code drops tautological, stale, and hack-excuse comments, and cross-cutting decisions belong in an ADR.
 - A blank line goes before an `if` or loop that follows a declaration, before a `return` or `throw` that follows another statement, and after a closed block. This holds even when the rest of the file skips it, unless a configured formatter rewrites spacing.
 - The first version is already cheap: no query or file read inside a loop, and a cache or index waits for a measured slow spot.
 - It never cuts input validation, error handling that prevents data loss, security, accessibility, or anything you asked for, and it never silences the compiler or linter.
