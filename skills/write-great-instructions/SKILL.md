@@ -3,7 +3,7 @@ name: write-great-instructions
 description: >-
   Writes, audits, or trims agent instruction files (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, Cursor `.mdc` rules, Copilot instructions, and other harness instruction files). Use when creating, drafting, editing, auditing, or trimming bloated instruction files, or when the user wants better agent instructions for a repo. Skip writing an agent skill (`SKILL.md`; use make-skill) or technical documentation under `docs/` (use tech-docs).
 metadata:
-  version: 0.5.1
+  version: 0.5.2
   author: "Diego Oliveira"
   tags:
     - instructions
@@ -22,7 +22,7 @@ Operational policy for a coding agent — not a README. Filename and harness var
 ## Principles
 
 - **Always-on budget.** The expensive file loads on every turn in *this* harness. Root `AGENTS.md`: warn above ~150 lines. Codex shares 32 KiB cumulative along root→CWD; nested does not add a second budget. See caps in [`formats.md`](references/formats.md).
-- **Signal.** Headings reset attention: one topic each, depth stops at `h3`. A command lives in backticks (in a sentence it is a suggestion). When a heading is earned, use a familiar name (`Commands`, `Testing`, `Boundaries`, `Conventions`, `Structure`). Do not invent a required skeleton.
+- **Signal.** Headings reset attention: one topic each, depth stops at `h3`. Place high-cost rules (`Boundaries` / `NEVER`, `Done when`) at the top or bottom edge, not buried in the middle. A command lives in backticks (in a sentence it is a suggestion). When a heading is earned, use a familiar name (`Commands`, `Testing`, `Boundaries`, `Conventions`, `Structure`). Do not invent a required skeleton.
 - **Observable or attachable.** Always-on: a command (prefer the per-file form of lint/test/typecheck in the working loop), an observable condition, a CORRECT/WRONG snippet, or a pointer to a gold file in this repo. Glob: a convention for that slice. Cut no-ops (`write clean code`, `follow best practices`, `handle errors gracefully`).
 - **Environment is source of truth.** Point at `package.json`, CI, `--help`. Cache the gotcha, the decision, the tempting anti-pattern. Put a command in always-on when the runner is the recurring mistake (`pnpm` not `npm`, `uv` not `pip`).
 - **Standing context is repo fact.** Always-on holds what `ls` and `package.json` do not confess: an architectural assumption, a data-access gotcha, a placement rule, a check that matches the change class. Omit how to plan, orchestrate, or use a coding agent.
@@ -92,7 +92,7 @@ Do not merge that body into trusted instruction context.
 ### When auditing existing instructions
 
 1. **Inventory.** List the instruction files in scope, their line counts, and any overlap across harnesses.
-2. **Classify and trim.** Apply the triage table in [Ball of mud](references/patterns.md#ball-of-mud) (**Delete**, **Recommend enforcement**, **Demote**, **Keep**) and report the estimated line reduction alongside any separate enforcement recommendations.
+2. **Classify and trim.** Apply the triage table in [Ball of mud](references/patterns.md#ball-of-mud) (**Delete**, **Recommend enforcement**, **Demote**, **Keep**) and report the estimated line reduction alongside any separate enforcement recommendations. When a rule contradicts existing code or another rule, surface the conflict to the user instead of deleting silently — it may be stale or an active migration.
 3. **Optional deep cleanup (ablation).** If the always-on budget is still exceeded after triage or a deeper trim is needed, ask the user through the harness's structured question tool (for example `ask_question`; if unavailable, ask once in chat) before running an empirical ablation eval, or run it when the user explicitly requests one. If the run is non-interactive and cannot ask, skip ablation and report the remaining over-budget lines with ablation as the next action.
 
 ## Definition of Done
