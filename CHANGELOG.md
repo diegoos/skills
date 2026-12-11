@@ -20,6 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `write-great-instructions`: adds the **Enforce before prose** principle with ratchet recommendations, an audit flow for bloated instruction files with estimated line reduction, excuse-rule detection, and optional empirical ablation gated by the harness question tool, plus audit triggers in the description (inspired by `@poteto` and `@mattpocockuk`).
 - `write-great-instructions`: surfaces instruction-vs-code and rule-vs-rule conflicts during audits before deleting, places high-cost guardrails at the top or bottom edges of always-on files, and documents legacy root `.windsurfrules` migration in `references/formats.md`.
 - `coding`: updates the `Comments` Floor rule to delete tautological and stale comments on touched code, reject hack-excuse comments in favor of fixing or flagging the root cause, and direct cross-cutting architectural decisions to ADRs (inspired by `@mattpocockuk`).
+- `code-review`: adds untrusted-content prompt-injection discipline, verifies checkout/ref integrity before running local checks, enforces directory-scoped `AGENTS.md`/`CLAUDE.md` rules (with repo precedence over the Quality Floor) and `Intent`/test-quality checks, and expands `references/checklists.md` with LLM context leakage, resource leaks, staleness-sensitive caching, and dependency install-script/supply-chain cues.
 
 ## [0.4.0] - 2026-11-30
 
