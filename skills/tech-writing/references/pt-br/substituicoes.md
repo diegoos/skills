@@ -38,6 +38,8 @@ Substituições para palavras e expressões que deixam o texto técnico longo ou
 | uma série de, diversos, vários | o número quando a fonte dá o número, ou "mais de um" |
 | levar em consideração, levar em conta | considerar |
 | dar uma olhada | examinar |
+| simplesmente, facilmente, rapidamente, basta, por favor (em procedimento) | remova |
+| e/ou, arquivo(s), etc., ex., i.e. | ou, plural direto, nomeie os itens ou remova, por exemplo, isto é |
 
 ## Verbo genérico com substantivo
 

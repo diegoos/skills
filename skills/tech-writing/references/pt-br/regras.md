@@ -41,7 +41,7 @@ O ASD-STE100 não tem versão oficial para o português. No modo estrito, diga i
 - Não use mais de três complementos com "de" em sequência. Escreva "a latência das consultas do banco", e não "a medição da latência das consultas do banco de dados do serviço". Divida a frase quando necessário.
 - Quando um nome técnico tiver mais de quatro palavras, escreva o nome completo uma vez, com a sigla entre parênteses. Depois, use a sigla.
 - Não use mesóclise. Coloque o pronome oblíquo de forma simples. Se o pronome oblíquo deixar a frase confusa, repita o substantivo: escreva "Remova a tampa do painel. Limpe a tampa.", e não "Remova a tampa do painel e limpe-a."
-- Se "isto" ou "isso" puder se referir a mais de uma coisa, escreva a coisa de novo.
+- Nunca use "isso" ou "o que" solto para apontar para uma oração inteira. Acompanhe com um substantivo ("essa falha", "esse ajuste") ou repita o sujeito. Coloque "apenas", "somente" e "não" logo ao lado do termo que modificam.
 - A preposição "com" pode deixar o sentido confuso. Escreva "Use a flag `--force` para substituir o arquivo", e não "Substitua o arquivo com a flag `--force`".
 - Use "você" como forma de tratamento em todo o texto. Não misture "você", "o usuário" e "o senhor" no mesmo documento.
 - Não use formas coloquiais. Escreva "para", e não "pra". Escreva "está", e não "tá". Escreva "você", e não "vc".

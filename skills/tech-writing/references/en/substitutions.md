@@ -38,6 +38,8 @@ Plain replacements for words and phrases that make English technical text longer
 | sufficient | enough |
 | numerous, multiple, several | the number when the source gives it, or "more than one" |
 | prerequisite (as an adjective) | necessary |
+| simply, easy, quickly, please (in a procedure) | remove |
+| e.g., i.e., etc., and/or, file(s) | for example, that is, name the items or remove, or, files |
 
 ## Weak verb with a noun
 

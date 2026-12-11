@@ -32,6 +32,7 @@ In strict mode, every word must be a declared technical noun or verb, or an appr
 - Match contractions to the mode and document type (inferred from the text or prompt). In strict mode and in formal documents (specifications, safety manuals, compliance docs, formal reports), do not use contractions: write "do not", "it is", "cannot". In pragmatic mode for conversational technical documents (READMEs, developer guides, pull request descriptions, review comments), allow natural contractions ("don't", "it's", "can't") and use them consistently across the text.
 - After a negative verb of showing, `that` asserts the content: "The metrics do not show that the app works" says the app works. Restructure: "The metrics do not show the state of the app."
 - Do not turn legal noun groups of two or three words ("database query time") into `of` chains ("the time of the queries of the database"). Use a preposition only for a group of four or more nouns: "the shock absorber assembly of the main landing gear".
+- Place "only" and "not" directly next to the word they modify, and pair "this" with a noun ("this error") instead of pointing at a whole clause.
 
 ## Words
 

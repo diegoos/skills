@@ -39,6 +39,8 @@ When no simple word carries the meaning, use these moves in this order:
 3. Use the technical term from the project glossary, and use it everywhere.
 4. Keep the accurate word and put it on the flag list with the reason.
 
+When a style rule makes a sentence worse, fix the sentence another way or keep the clearer sentence and put it on the flag list with the reason.
+
 ## Text types
 
 | | Procedure | Description |
@@ -54,11 +56,14 @@ Keep the two types in separate passages. A passage that needs an invented agent 
 - Write short, clear sentences. Count the words with the rules in [Punctuation and word count](#punctuation-and-word-count).
 - Write one instruction in each sentence. Two actions can share a sentence only when they occur at the same time: "Hold the key and turn the knob."
 - Write one topic in each sentence.
-- When the reader must know a condition first, put the condition first and add a comma: "If the build fails, read the log."
+- When the reader must know a condition first, put the condition first and add a comma: "If the build fails, read the log." When a passage covers a common path and edge cases, state the common case first.
 - Keep all the words: subject, verb, articles, and conjunctions. Do not write in telegraph style ("Config updated, restart needed").
 - Use connecting words to show how sentences relate ("then", "but", "as a result", "because").
-- If a pronoun can refer to more than one noun, write the noun again.
-- Use a vertical list for complex text, and keep parallel grammatical form across list items. In a list of commands with "do not", write "do not" in each item.
+- If a pronoun can refer to more than one noun, write the noun again. Never use a standalone demonstrative or relative pronoun ("this", "which", "isso", "o que") to point at a whole clause. Pair it with a noun ("this error", "essa falha") or restate the subject.
+- Use a vertical list for complex text: numbered lists only for required sequences, bullets for everything else. Introduce a list with a complete sentence and keep parallel grammatical form across list items. In a list of commands with "do not", write "do not" in each item.
+- Keep restricting words ("only", "not", "somente", "apenas", "não") right next to the word they modify ("reads only the cache", not "only reads the cache").
+- Make the scope of "and" or "or" ("e" or "ou") clear, and repeat the article in a series when it prevents a misread.
+- Write link text that says where the link goes. Do not write "click here", "clique aqui", or "this link".
 
 ## Labels
 
@@ -83,18 +88,20 @@ A label is a heading, a table cell, or a list item of three words or fewer that 
 
 - Use each word with one meaning in the whole text.
 - Use one name for one item throughout the text. "Service", "app", and "system" for the same item confuse the reader.
-- Use the technical names from the project, the code, and its UI. Keep the exact spelling and case of identifiers.
+- Use the technical names from the project, the code, and its UI, and keep the exact spelling and case of identifiers. Write the real symbol, file, flag, or command name ("--dry-run") instead of a descriptive synonym ("the preview flag"), and define an unfamiliar named term or pattern on first use.
 - Do not turn a technical noun into a verb.
 - Do not join more than three nouns in a noun group. Three is a ceiling, not a target: keep clear groups of two or three words.
 - Do not use vague quantifiers ("many", "several", "some", "various"). If the source gives the number, write the number. If the count changes by design, write "more than one". If the source gives no number, keep the word and put it on the flag list.
 - Do not use words that need a judgment ("appropriate", "relevant", "normal", "regular", "important"). If the source gives a measurable condition, write it: "every 24 h", "if the value is more than 500 ms". If the source gives no condition, keep the word and put it on the flag list.
 - Do not tell the reader to judge ("use your judgment", "it depends"). Give the decision rule: "If X, do Y."
 - Do not use slang, jargon, idioms, or metaphors as technical terms.
+- Do not use condescending words or politeness filler in procedures ("simply", "easy", "quickly", "please", or in Portuguese "simplesmente", "facilmente", "rapidamente", "basta", "por favor").
 
 ## Punctuation and word count
 
 - Do not use the semicolon. Write two sentences.
 - Do not use em dashes (`—`), en dashes (`–`), or spaced double hyphens (` -- `) in prose. Use a period, a comma, a colon, or parentheses instead. Keep dashes only inside code, commands, paths, and URLs.
+- Do not use ambiguous slashes ("and/or", "e/ou"), optional-plural suffixes ("file(s)", "arquivo(s)"), "etc.", or Latin abbreviations ("e.g.", "i.e.", "vs.") in prose. Write explicit forms instead ("or", plain plural, "for example", "that is", "por exemplo", "isto é").
 - You can use parentheses for references, item numbers, abbreviations, and short explanations.
 - Count each of these items as one word:
   - a number, or a number with its unit
@@ -155,7 +162,7 @@ Leftovers and wrong reader:
 - Chat residue: greetings, praise, offers, and closings. Remove them.
 - Knowledge-limit disclaimers and plausible guesses ("based on available information", "not widely documented", "likely uses"). State what the source does not give, or cut the sentence.
 - Text about the document ("This section describes", "was added to replace"), empty lead-ins before code, tables, or lists ("The following example shows:", "Below are the steps:"), and obvious narration right after a self-explanatory command or code snippet. Write about the subject and let headings and blocks speak for themselves.
-- Re-explaining background the reader already has. In replies, pull request descriptions, and status updates where context is shared, lead with the decision or answer and keep only the facts needed to act.
+- Re-explaining background the reader already has. In replies, pull request descriptions, and status updates where context is shared, lead with the decision or answer and keep only the facts needed to act. Keep a pull request description short enough to read in under a minute: link logs, SHA lists, and long metric tables instead of pasting them.
 
 After the pass, run a literal scan over the full draft for the tells that survive a rewrite most often: prose dashes (`—`, `–`, ` -- `), AI-filler words and calques (`prontidão` / abstract `readiness`, `robusto` / `robust`, `crucial`, `orquestrar`, `alavancar` / `leverage`), trailing gerund/`-ing` tails (`..., garantindo X`, `..., ensuring X`), `Not X but Y` contrasts, one-line closers, forced triads, and decorative bold labels.
 
@@ -177,6 +184,7 @@ Structure:
 - [ ] Complex text is a vertical list.
 - [ ] The text has no semicolons.
 - [ ] The prose has no em dashes (`—`), en dashes (`–`), or ` -- `.
+- [ ] Numbered lists are used only for sequences, link text names its target, and prose has no slashes ("and/or"), "(s)", "etc.", or Latin abbreviations.
 
 Words and verbs:
 
@@ -188,6 +196,7 @@ Words and verbs:
 - [ ] No vague quantifier, judgment word, or judgment instruction remains.
 - [ ] Verbs carry the actions. No weak verb with a noun.
 - [ ] Each ambiguous pronoun is replaced with its noun.
+- [ ] Procedures have no condescending or politeness filler ("simply", "easy", "please", "basta"), and restricting words ("only", "not") sit next to what they modify.
 
 Human pass:
 
