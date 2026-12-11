@@ -112,21 +112,25 @@ Estas palavras têm um sentido técnico diferente do sentido comum, ou parecem s
 
 ## Vícios de IA
 
-Palavras e expressões em português para os padrões de [Human pass](../general.md#human-pass). Remova cada expressão e escreva o fato diretamente.
+Palavras, pontuações e expressões em português para os padrões de [Human pass](../general.md#human-pass). Remova cada ocorrência na varredura final e escreva o fato diretamente.
 
 | Vício | Ação |
 | --- | --- |
+| travessão (`—`), meia-risca (`–`) ou ` -- ` na prosa | Substitua por ponto final, vírgula, dois-pontos ou parênteses. Mantenha hífens e traços apenas em código, comandos, caminhos e URLs. |
+| prontidão (calque de "readiness" fora de contexto militar ou de plantão) | Nomeie o estado ou comportamento real (disponibilidade, carregamento, renderização, saúde do serviço, ou "estar pronto"). |
+| endereçar (calque de "address"), alavancar (calque de "leverage"), fomentar, potencializar | resolver, tratar, corrigir; usar, aproveitar; estimular, aumentar (com fato). |
+| ..., garantindo que / ..., assegurando que / ..., permitindo que / ..., visando / ..., evitando assim (caudas de gerúndio) | Corte a cauda vazia ou escreva uma segunda frase direta com verbo conjugado. |
 | Certamente!, Com certeza!, Ótima pergunta!, Olá! | Remova. Comece com a resposta. |
 | Espero ter ajudado, Fique à vontade para perguntar, Estou à disposição | Remova. |
 | Vale destacar que, Vale ressaltar que, É importante notar que, Cabe ressaltar que | Remova a locução. Mantenha o fato. |
 | Vamos mergulhar, Vamos explorar, Aqui está o que você precisa saber | Remova. Comece com o primeiro fato. |
 | Não é apenas X, é Y; Não se trata de X, mas de Y | Escreva Y. |
 | Em suma, Em resumo, Em síntese, Em conclusão (no fim do texto) | Remova. Termine no último fato ou passo. |
-| crucial, fundamental, robusto, robustez, resiliência (sem critério técnico), alavancar, fomentar, potencializar, sinergia, holístico, de forma holística, jornada, cenário (abstrato) | Use a palavra simples ou o fato que pode ser medido. |
-| otimizar, viabilizar, aprimorar, abrangente, ecossistema (abstrato), solução (vago), sem fricção, em escala (sem número), de forma eficiente | Aplique o teste da afirmação vazia: corte, ou diga o efeito mensurável. |
+| crucial, fundamental, robusto, robustez, resiliência (sem critério técnico), sinergia, holístico, de forma holística, jornada, cenário (abstrato), espinha dorsal, pilar | Use a palavra simples ou o fato que pode ser medido. |
+| otimizar, viabilizar, aprimorar, abrangente, ecossistema (abstrato), solução (vago), sem fricção, em escala (sem número), de forma eficiente, de ponta a ponta / fim a fim (vago) | Aplique o teste da afirmação vazia: corte, ou diga o escopo ou efeito mensurável. |
+| mitigar (fora de gestão formal de risco), contemplar / abrange (vago), alinhado com / em linha com | reduzir ou evitar; incluir ou cobrir; segue ou compatível com. |
 | orquestrar (fora de arquitetura como Kubernetes ou Airflow) | organizar, coordenar, controlar |
 | em conformidade com (em código simples, fora de norma legal ou compliance) | obedecer a, seguir |
-| prontidão (tradução literal de "readiness" fora de contexto militar ou de plantão) | Nomeie o estado ou comportamento real (renderização, carregamento, disponibilidade, ou "estar pronto"). |
 | Abaixo estão os passos, Confira o exemplo a seguir, Este comando executa (quando óbvio) | Remova a ponte vazia ou a narração óbvia. |
 | atua como, funciona como, conta com (com sentido de "é" ou "tem") | é, tem |
 | A verdadeira questão é, no fundo, o que realmente importa, X vira uma armadilha | Substitua pela afirmação concreta. |

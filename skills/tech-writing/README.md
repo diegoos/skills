@@ -24,7 +24,7 @@ Then ask in plain language, for example "Rewrite this runbook to be clearer and 
 2. Classify each passage as a procedure (20-word limit, imperative) or a description (25-word limit, active voice).
 3. List the source propositions and build a terms table so each item keeps one name.
 4. Draft the text or per-violation rewrites, and keep every fact, condition, number, qualifier, and verb object.
-5. Run the human pass across the full document to cut mechanical rhythm and AI patterns. Recheck `Not X but Y` contrasts, one-line closers, forced triads, dashes, and bold labels.
+5. Run the human pass and a literal scan across the full document to remove prose dashes (`—`, `–`, ` -- `), AI-filler words and calques (such as `prontidão` or abstract `readiness`), trailing gerund/`-ing` tails, `Not X but Y` contrasts, one-line closers, forced triads, and decorative bold labels.
 6. Verify the draft against the propositions and checklists. Redo earlier steps for fixable failures, and flag only items that cannot change without a change in meaning.
 7. Return the output for the task.
 

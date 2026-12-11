@@ -82,18 +82,21 @@ These pairs look close and change the meaning. Do not replace the left word with
 
 ## AI filler
 
-English words and phrases for the patterns in [Human pass](../general.md#human-pass). Remove each phrase, then state the fact directly.
+English punctuation, words, and phrases for the patterns in [Human pass](../general.md#human-pass). Remove every match during the final scan, then state the fact directly.
 
 | Avoid | Action |
 | --- | --- |
+| em dash (`—`), en dash (`–`), or ` -- ` in prose | Replace with a period, a comma, a colon, or parentheses. Keep dashes only inside code, commands, paths, and URLs. |
+| readiness (abstract noun outside operational readiness or health probes) | Name the concrete state or behavior (availability, loading, rendering, health check, or "ready"). |
+| ..., ensuring X / ..., enabling Y / ..., allowing Z / ..., fostering W (trailing `-ing` tails) | Cut the empty tail or write a direct second sentence with a finite verb. |
 | Certainly!, Of course!, Great question! | Remove. Start with the answer. |
 | I hope this helps, Let me know if, Feel free to | Remove. |
 | It is important to note that, It is worth mentioning that, Note that (in prose) | Remove the phrase. Keep the fact. |
 | Let's dive in, Let's explore, Here's what you need to know | Remove. Start with the first fact. |
 | In summary, In conclusion, Overall (as a closer) | Remove the closer. End on the last fact or step. |
-| crucial, pivotal, seamless, robust (figurative), delve, showcase, landscape (abstract) | Use the plain word or the measurable fact. |
-| streamline, empower, enhance, unlock, comprehensive, holistic, key (vague adjective), at scale (without numbers), efficiently (vague) | Apply the empty-claim test: cut it, or state the measurable effect. |
-| readiness (abstract noun outside operational readiness or health probes) | Name the concrete state or behavior (rendering, loading, availability, or "ready"). |
+| crucial, pivotal, seamless, robust (figurative), delve, showcase, landscape (abstract), backbone, pillar | Use the plain word or the measurable fact. |
+| streamline, empower, enhance, unlock, comprehensive, holistic, key (vague adjective), at scale (without numbers), efficiently (vague), end-to-end (vague), under the hood, out of the box, tailored | Apply the empty-claim test: cut it, or state the concrete scope, mechanism, or measurable effect. |
+| mitigate (outside formal risk management), address (vague verb), encompasses, aligns with | reduce or prevent; fix or handle; includes or covers; matches. |
 | The following steps explain, Below is an example of, This command runs (when obvious) | Remove the filler lead-in or obvious narration. |
 | serves as, stands as, boasts, features (as "has") | is, has |
 | the real question is, at its core, what really matters, X becomes a trap | Replace with the concrete claim. |

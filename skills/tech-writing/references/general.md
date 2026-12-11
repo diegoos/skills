@@ -94,6 +94,7 @@ A label is a heading, a table cell, or a list item of three words or fewer that 
 ## Punctuation and word count
 
 - Do not use the semicolon. Write two sentences.
+- Do not use em dashes (`—`), en dashes (`–`), or spaced double hyphens (` -- `) in prose. Use a period, a comma, a colon, or parentheses instead. Keep dashes only inside code, commands, paths, and URLs.
 - You can use parentheses for references, item numbers, abbreviations, and short explanations.
 - Count each of these items as one word:
   - a number, or a number with its unit
@@ -130,7 +131,7 @@ Rhythm and clarity:
 Staging instead of stating:
 
 - "Not X but Y" contrasts where nobody claimed X, including split forms ("This does not mean X. It means Y.") and clipped tails ("..., no guessing"). State Y directly. Keep a contrast only when the negative half corrects a real misconception or carries real information.
-- One-line closers that repeat the paragraph, dramatic fragments ("No lock-in. No boilerplate."), sentences that restate what an example just showed, and list items that all end with a repetitive mini-conclusion ("..., ensuring safety"). Cut them unless they add a new fact or consequence.
+- One-line closers that repeat the paragraph, dramatic fragments ("No lock-in. No boilerplate."), sentences that restate what an example just showed, and trailing participle/gerund tails on sentences or list items ("..., ensuring safety", "..., enabling scale", "..., garantindo consistência", "..., permitindo escalar"). Cut them unless they add a new fact or consequence, and when they do, state it in a direct sentence with a finite verb.
 - Sayings that sound deep ("the real question is", "at its core", "what really matters", "X becomes a trap"). Replace with the concrete claim.
 - Staged openers and throat-clearing before the point. State the point.
 - Arguing with no one ("This isn't mainly about...", "To be clear", "A tempting approach would be...", "You might think... but..."). Cut the strawman; keep an objection only when the source attributes it or a reader would actually weigh it.
@@ -139,7 +140,7 @@ Staging instead of stating:
 Inflation and borrowed authority:
 
 - Forced groups of three. Keep three items only when the meaning has three distinct parts.
-- Inflated words and claims, including generic praise openers in READMEs or pull requests ("improves quality and maintainability"). Empty-claim test: if removing an adjective or adverb ("seamless", "comprehensive", "efficiently") leaves the technical claim unchanged, cut it; if it hides a measurable fact, state the fact.
+- Inflated words, literal calques, and empty claims, including generic praise openers in READMEs or pull requests ("improves quality and maintainability") and abstract nouns translated literally from English into another language (such as `prontidão` for "readiness", `endereçar` for "address", `alavancar` for "leverage"). Empty-claim test: if removing an adjective or adverb ("seamless", "comprehensive", "efficiently") leaves the technical claim unchanged, cut it; if it hides a measurable fact, state the fact.
 - Vague connections ("associated with", "linked to", "connected to") that hide how two things relate. Name the real relationship, or keep the vague wording if the source does not state it.
 - Borrowed authority ("experts recommend", "industry best practices") with no named source. Name the source or state the technical reason.
 - Long substitutes for "is" and "has". Write "is" or "has".
@@ -147,7 +148,7 @@ Inflation and borrowed authority:
 Formatting by rule:
 
 - Bold labels on every list item, emojis, decorative headings, Title Case on every heading, and horizontal rules (`---`) between every section. Use sentence case for headings, remove decorative formatting, and turn a bold-labeled list into prose when the labels add no information (keep vertical lists for steps or complex items).
-- Em dashes and en dashes (including spaced dashes and ` -- `) used to join clauses. Use a period, a comma, a colon, or parentheses. Dashes in code, commands, paths, and URLs stay.
+- Em dashes (`—`), en dashes (`–`), and spaced double hyphens (` -- `) used anywhere in prose. Always replace them with a period, a comma, a colon, or parentheses. Dashes stay only inside code, commands, paths, and URLs.
 
 Leftovers and wrong reader:
 
@@ -156,7 +157,7 @@ Leftovers and wrong reader:
 - Text about the document ("This section describes", "was added to replace"), empty lead-ins before code, tables, or lists ("The following example shows:", "Below are the steps:"), and obvious narration right after a self-explanatory command or code snippet. Write about the subject and let headings and blocks speak for themselves.
 - Re-explaining background the reader already has. In replies, pull request descriptions, and status updates where context is shared, lead with the decision or answer and keep only the facts needed to act.
 
-After the pass, recheck the five tells that survive a rewrite most often: `Not X but Y` contrasts, one-line closers, forced triads, dashes, and bold labels.
+After the pass, run a literal scan over the full draft for the tells that survive a rewrite most often: prose dashes (`—`, `–`, ` -- `), AI-filler words and calques (`prontidão` / abstract `readiness`, `robusto` / `robust`, `crucial`, `orquestrar`, `alavancar` / `leverage`), trailing gerund/`-ing` tails (`..., garantindo X`, `..., ensuring X`), `Not X but Y` contrasts, one-line closers, forced triads, and decorative bold labels.
 
 ## Checklist
 
@@ -175,6 +176,7 @@ Structure:
 - [ ] Each paragraph has one topic, the topic sentence first, and six sentences or fewer.
 - [ ] Complex text is a vertical list.
 - [ ] The text has no semicolons.
+- [ ] The prose has no em dashes (`—`), en dashes (`–`), or ` -- `.
 
 Words and verbs:
 
@@ -189,4 +191,7 @@ Words and verbs:
 
 Human pass:
 
-- [ ] No pattern from [Human pass](#human-pass) remains.
+- [ ] Literal scan found zero em dashes (`—`), en dashes (`–`), or ` -- ` outside code, commands, paths, and URLs.
+- [ ] No word or phrase from the language AI-filler table (`Vícios de IA` / `AI filler`) or literal calque (such as `prontidão` / abstract `readiness`) remains.
+- [ ] No `Not X but Y` contrast, trailing gerund/`-ing` tail (`..., garantindo X` / `..., ensuring X`), one-line closer, or forced triad remains.
+- [ ] No decorative bold list labels, emojis, empty lead-ins, or throat-clearing openers remain.
