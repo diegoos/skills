@@ -17,6 +17,7 @@ Reference for Step 4 of [`SKILL.md`](../SKILL.md). Read before writing any file 
 - **Evidence bar**: include numbers (limits, timeouts, budgets) only when a config, test, or comment in the repo states them.
 - **Pointers over copies**: link directly to the file or directory that owns the implementation detail instead of summarizing its contents.
 - **Clean structure**: keep one topic per heading, put commands in backticks, stop heading depth at `h3`, and keep skill meta-commentary out of `docs/`.
+- **No AI slop**: write direct, active-voice prose and run a literal scan before finishing. Never use em dashes (`—`), en dashes (`–`), or ` -- ` in prose (use a period, comma, colon, or parentheses; keep dashes only in code, commands, paths, and URLs). Cut AI filler, inflated adjectives, and literal calques (such as `prontidão` / abstract `readiness`, `robusto` / `robust`, `crucial`, `orquestrar`, `alavancar` / `leverage`, `endereçar`, `holístico`, `sem fricção` / `seamless`, `abrangente` / `comprehensive`, `cenário` / `landscape`, `mitigar` when `reduzir`/`evitar` fits). Cut `Not X but Y` contrasts, trailing gerund/`-ing` clauses (`..., garantindo X`, `..., ensuring X`), one-line summary closers, forced triads, empty lead-ins (`Abaixo estão...`, `Below are...`), and decorative bold list labels.
 
 ## Index template
 

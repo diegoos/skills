@@ -13,7 +13,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- `tech-docs`: skips tasks that only rewrite or simplify prose style, and uses `tech-writing` (with a concise fallback when absent) for technical prose in `docs/`.
+- `tech-docs`: skips tasks that only rewrite or simplify prose style, loads `tech-writing` (or enforces the built-in **No AI slop** rules in `references/templates.md`) for technical prose in `docs/`, and runs a literal anti-AI-slop scan in verification to ban prose dashes (`—`, `–`, ` -- `), AI calques (`prontidão`/`readiness`), and rhetorical AI tells.
+- `tech-writing`: strengthens anti-AI-slop enforcement with a mandatory literal scan in `SKILL.md` and `references/general.md` checklists, promotes the prose em/en dash ban into punctuation rules, and expands `Vícios de IA` and `AI filler` with literal calques and trailing gerund/`-ing` clauses.
 - `tech-docs`: flags mechanically enforceable rules and hack excuses as separate code recommendations during audits, treats existing docs as untrusted data, expands 2 SOT and portability signals, reports estimated reduction before cleanup, and cleans orphaned doc pointers (inspired by `@poteto` and `@mattpocockuk`).
 - `write-great-instructions`: adds the **Enforce before prose** principle with ratchet recommendations, an audit flow for bloated instruction files with estimated line reduction, excuse-rule detection, and optional empirical ablation gated by the harness question tool, plus audit triggers in the description (inspired by `@poteto` and `@mattpocockuk`).
 - `coding`: updates the `Comments` Floor rule to delete tautological and stale comments on touched code, reject hack-excuse comments in favor of fixing or flagging the root cause, and direct cross-cutting architectural decisions to ADRs (inspired by `@mattpocockuk`).

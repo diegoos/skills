@@ -1,6 +1,6 @@
 # tech-docs
 
-Writes and trims clean technical documentation ("clean docs") under `docs/` — documenting only what is necessary while keeping the codebase as the single source of truth (SSOT).
+Writes and trims clean technical documentation ("clean docs") under `docs/`, documenting only what is necessary while keeping the codebase as the single source of truth (SSOT).
 
 Works for services, CLIs, libraries, workers, and monorepos.
 
