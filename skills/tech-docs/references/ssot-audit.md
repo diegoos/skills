@@ -29,7 +29,8 @@ Flag a doc or section as **Remove** or **Trim to pointer** when it duplicates:
 - Coding patterns or style examples already visible in source files or enforced by linters.
 - Behavioral specs (`Given/When/Then` or `SHALL` lists) that restate implemented and tested code.
 - Stale architecture notes that contradict the current tree.
-- Duplicate paraphrases of the same concept across multiple docs (keep one home and link to it).
+- Duplicate paraphrases of the same non-code fact across multiple docs (keep one home heading and link to it with at most a one-line gloss).
+- Unchecked code snippets copied from source that can drift on renames (replace with a pointer to the real source or test file).
 - Catch-all files with vague names (`docs/notes.md`, `docs/misc.md`, `docs/guide.md`) that force an agent to open the file to see whether it applies.
 - Generic prose that fails the portability test (sentences that could move unchanged to another repository) or vague adjective directives with no evidence.
 

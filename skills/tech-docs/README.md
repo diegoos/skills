@@ -37,4 +37,6 @@ docs/
 
 - [`SKILL.md`](SKILL.md): SSOT rule, workflow steps, and boundaries
 - [`references/ssot-audit.md`](references/ssot-audit.md): classification rules for existing docs and user confirmation flow
-- [`references/templates.md`](references/templates.md): lean templates and writing rules
+- [`references/templates.md`](references/templates.md): lean templates and document rules
+
+Delegates prose writing and anti-AI-slop rules to [`tech-writing`](../tech-writing/README.md) when installed, or instructs the agent to use ASD-STE100 (Simplified Technical English) when `tech-writing` is absent.
