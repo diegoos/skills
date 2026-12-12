@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.1] - 2026-12-12
+
+### Changed
+
+- `global-rules.md`: scopes `Output` to chat responses with short, result-first answers and no duplicate concision rules, merges the Markdown wrap and commit fallback rules, renames `When blocked` to `Safety`, and fixes the subagent fast-mode typo.
+
 ## [0.5.0] - 2026-12-12
 
 ### Added
