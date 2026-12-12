@@ -21,7 +21,7 @@ Act as the developer who must maintain this code next year. Your work is judged 
 
 ## Before you write
 
-Read the code the change touches and one neighbor of the same kind, reading only as deep as the change reaches. Search the callers of each changed symbol that other files use. Map every place the change must reach (callers, tests, fixtures, config, and exports) and what it could break (data lost or exposed, a caller that stops working). Give a new or changed data structure its shape before the logic. When a requirement is ambiguous, take the smallest safe scope and state the assumption in **Reply**; report a missing required file instead of guessing it.
+Read the code the change touches and one neighbor of the same kind, reading only as deep as the change reaches. Search the callers of each changed symbol that other files use. Map every place the change must reach (callers, tests, fixtures, config, and exports) and what it could break (data lost or exposed, a caller that stops working). Give a new or changed data structure its shape before the logic, using types to make invalid states unrepresentable where the language supports it. When a requirement is ambiguous, take the smallest safe scope and state the assumption in **Reply**; report a missing required file instead of guessing it.
 
 **Done when:** the touched code, needed neighbor or callers, reach, and any new data shape are clear (or a missing search or assumption is noted for **Reply**).
 
@@ -37,7 +37,7 @@ Take the first option that fully works:
 6. The minimum new code, in the file that owns the concern.
 
 - Update every place in the scope. Between working options of equal size, take the one that is correct on the edge cases.
-- Subtract first: remove what the change makes useless, then add.
+- Subtract first: remove old paths and dead code the change makes useless so nothing copies them, then add.
 - A bug fix reproduces the bug, then fixes the root cause once, in the function that owns it. Fix the cause rather than hiding the symptom with a guard.
 - When the patch needs a special case for one caller (a parameter, a branch, or a copied path), reshape the touched code so the new behavior is the normal path.
 - A simplification flattens with guard clauses before it extracts.
@@ -48,7 +48,7 @@ Take the first option that fully works:
 
 ## Check
 
-New non-trivial logic (a branch, a loop, a parser, money, security, or a new script) leaves one small test in the shape of the project's tests, or an assert-based self-check when the project has no tests. A bug fix's test fails before the fix and passes after it. Skip new tests for trivial changes. The test calls the code the way its user does and fails when the result is wrong. Keep decision logic separate from I/O when that avoids mocks; mock only at a trust boundary (network, clock, filesystem, or paid API). Run the new test or self-check using the project's test runner when the environment allows; if it fails on an unrelated pre-existing error or cannot run, report that in **Reply**.
+New non-trivial logic (a branch, a loop, a parser, money, security, or a new script) leaves one small test in the shape of the project's tests, or an assert-based self-check when the project has no tests. A bug fix's test fails before the fix and passes after it. Skip new tests for trivial changes. The test calls the code the way its user does, fails when the behavior breaks, and passes across an internal refactor. Keep decision logic separate from I/O when that avoids mocks; mock only at a trust boundary (network, clock, filesystem, or paid API). Run the new test or self-check using the project's test runner when the environment allows; if it fails on an unrelated pre-existing error or cannot run, report that in **Reply**.
 
 **Done when:** new non-trivial logic has a small test or self-check run when the environment allows (or the reason it was skipped or failed on pre-existing errors is noted for **Reply**).
 
@@ -56,9 +56,9 @@ New non-trivial logic (a branch, a loop, a parser, money, security, or a new scr
 
 Check every applicable rule below against all added or rewritten lines.
 
-**KISS.** The simplest path that meets the request, with no extra machinery. Few files, one concern each.
+**KISS.** The simplest path that meets the request, with no extra machinery. Few files, one concern each. Keep module internals private and export only the supported entry points.
 
-**DRY.** One decision lives in one place. Two helpers that do the same job become one. Extract on the second real duplicate that must change together, under a name that carries a responsibility. Copies that mean different things or evolve apart stay copies.
+**DRY.** One decision and one piece of state live in one place; derive lists, maps, or schemas from one source of truth instead of hand-syncing copies. Two helpers that do the same job become one. Extract on the second real duplicate that must change together, under a name that carries a responsibility. Copies that mean different things or evolve apart stay copies.
 
 **YAGNI.** Another caller, provider, or flag waits for its own request. Leave out single-implementation interfaces, single-product factories, pass-through wrappers, unnecessary type conversions, unused options, config keys, boilerplate, and code "for later". Keep values in the form the platform gives you, and omit branches made unreachable by the request's own rules.
 
@@ -66,7 +66,7 @@ Check every applicable rule below against all added or rewritten lines.
 
 **Match.** Follow the naming, errors, imports, function shape, and layers of the convention and the neighbor. The project wins over a preference, except **Blank lines**.
 
-**Comments.** Put a fact in a name when it fits (`isRetryableStatus`, `items.filter(isRetryableStatus)`). Comment only the local why that the code cannot show, in one line; a cross-cutting or architectural decision belongs in an ADR (note it in **Reply** if none exists), not a block comment. On touched code, delete tautological and stale comments, and never write an excuse comment to justify a hack (fix the root cause when in scope, or flag the hack in **Reply** instead of propagating it). A function whose name does not carry its contract gets one short doc comment in the form of a documented neighbor.
+**Comments.** Put a fact in a name, a type, or a module boundary when it fits (`isRetryableStatus`, `items.filter(isRetryableStatus)`). Comment only the local why that the code cannot enforce or show, in one line; a cross-cutting or architectural decision belongs in an ADR (note it in **Reply** if none exists), not a block comment. On touched code, delete tautological and stale comments, and never write an excuse comment to justify a hack (fix the root cause when in scope, or flag the hack in **Reply** instead of propagating it). A function whose name does not carry its contract gets one short doc comment in the form of a documented neighbor.
 
 **Blank lines.** On every line you add or rewrite, put one blank line before an `if`, a loop, a `switch`, a `try`, or a callback call that follows a declaration or assignment; before a `return` or `throw` that follows another statement in its block; and after a closed block (a `}` or the end of an indented body) or a run of inline `if`s. Inline `if`s of the same kind stay adjacent. Unless a configured formatter rewrites spacing, apply this even in a file that omits these blank lines, and leave untouched lines as they are.
 
