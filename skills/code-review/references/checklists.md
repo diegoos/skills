@@ -6,7 +6,7 @@ Cues for Step 2 when the diff touches security, performance, architecture, or de
 
 Trace untrusted input (requests, uploads, webhooks, third-party APIs, LLM output) from entry to sink:
 
-- **AuthN vs AuthZ:** authentication on protected endpoints, plus ownership, tenant, or role proof on every resource read or mutation (IDOR).
+- **AuthN vs AuthZ:** authentication on protected endpoints, plus ownership, tenant, or role proof on every resource read or mutation (IDOR); feature flags or internal-only gates enforced on every entry point so gated behavior cannot leak when disabled.
 - **Input and sinks:** allowlist validation at trust boundaries; parameterized queries; encoded HTML output; validated redirect targets (open redirect); allowlisted server-side fetch URLs blocking private/reserved IPs (SSRF); symlink resolution (`realpath`) and allowlisted root checks before destructive path operations.
 - **Fail closed:** error paths and `catch` blocks around auth or validation deny access on failure.
 - **Secrets and data exposure:** hardcoded secrets, or sensitive fields (`passwordHash`, tokens, session headers, stack traces, raw SQL, PII) exposed in responses or logs.
