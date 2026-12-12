@@ -6,14 +6,14 @@ Use it to create or edit one of those files when the repo needs clearer agent po
 
 ## When to use it
 
-- You are writing or tightening an `AGENTS.md`, `CLAUDE.md`, or similar file
+- You are writing, auditing, or tightening an `AGENTS.md`, `CLAUDE.md`, or similar file
 - One of those files is open in the editor
 
 No subcommands. The agent reads `SKILL.md`, checks `formats.md` for the target filename, and writes.
 
 ## How it works
 
-Always-on files load on every turn, so they stay short. Put in them what this repo is, the architectural assumptions and data-access gotchas the agent would invent wrong, and the commands it would get wrong from `package.json` alone. While editing, prefer the per-file form of lint, test, and typecheck. When a convention needs an example, point at a real file in this repo. Add boundaries when secrets or generated paths exist.
+Always-on files load on every turn, so they stay short. Subtract before adding: prefer deterministic checks (types, linters with a ratchet, tests) over prose, and flag mechanically checkable rules as enforcement recommendations instead of keeping them in always-on text. Put in always-on only what this repo is, the architectural assumptions and data-access gotchas the agent would invent wrong, and the commands it would get wrong from `package.json` alone. While editing, prefer the per-file form of lint, test, and typecheck. When a convention needs an example, point at a real file in this repo. Add boundaries when secrets or generated paths exist.
 
 Give each heading one topic. Put commands in backticks so they read as commands. Standing context is a fact about the repo. Leave out a tutorial on how to use a coding agent.
 

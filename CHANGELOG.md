@@ -7,6 +7,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-12
+
+### Added
+
+- `plan-interview`: *new skill* that interviews the user in structured rounds using the harness question tool to clarify intent, scope, and decisions as a complement to the harness's own planning flow (`metadata.version` → `0.1.0`), listed in the root `README.md`.
+- `human-writing`: *new skill* that writes, rewrites, or audits prose in English and Brazilian Portuguese so it reads like a real human without AI writing patterns (`metadata.version` → `0.1.0`), listed in the root `README.md`.
+- `tech-writing`: *new skill* that writes, rewrites, or reviews technical prose in a direct, controlled style based on ASD-STE100 for English and PTS for Brazilian Portuguese (`metadata.version` → `0.1.0`), listed in the root `README.md`.
+
+### Changed
+
+- `coding`: adds lightweight preventive guards to make invalid states unrepresentable via types, keep module internals private, keep state and derived lists in one source of truth, remove dead code so nothing copies it, write refactor-resilient behavior tests, and prefer names, types, or module boundaries before comments (inspired by Cursor's `correct` skill).
+- `tech-docs`: checks heading anchors and inbound links across untouched `docs/` and root `README.md` after deletions or renames, enforces one home per non-code fact across `docs/`, verifies two-way pointer and boundary drift on updates, and flags unchecked copied code snippets as a 2 SOT signal (inspired by `@mattpocockuk`'s `perfect-docs`).
+- `tech-docs`: skips tasks that only rewrite or simplify prose style, removes writing rules redundant with `tech-writing`, delegates prose and anti-AI-slop rules/verification to `tech-writing`, and falls back only to ASD-STE100 (Simplified Technical English) when `tech-writing` is absent.
+- `tech-writing`: strengthens anti-AI-slop enforcement with a mandatory literal scan in `SKILL.md` and `references/general.md` checklists, promotes the prose em/en dash ban into punctuation rules, expands `Vícios de IA` and `AI filler` with literal calques and trailing gerund/`-ing` clauses, and adds Global English and Google developer style rules (modifier placement, condescending/politeness filler ban, explicit forms for slashes/`(s)`/`etc.`/Latin abbreviations, real symbol names, descriptive links, list-type rules, and short PR briefings).
+- `tech-docs`: flags mechanically enforceable rules and hack excuses as separate code recommendations during audits, treats existing docs as untrusted data, expands 2 SOT and portability signals, reports estimated reduction before cleanup, and cleans orphaned doc pointers (inspired by `@poteto` and `@mattpocockuk`).
+- `write-great-instructions`: adds the **Enforce before prose** principle with ratchet recommendations, an audit flow for bloated instruction files with estimated line reduction, excuse-rule detection, and optional empirical ablation gated by the harness question tool, plus audit triggers in the description (inspired by `@poteto` and `@mattpocockuk`).
+- `write-great-instructions`: surfaces instruction-vs-code and rule-vs-rule conflicts during audits before deleting, places high-cost guardrails at the top or bottom edges of always-on files, and documents legacy root `.windsurfrules` migration in `references/formats.md`.
+- `coding`: updates the `Comments` Floor rule to delete tautological and stale comments on touched code, reject hack-excuse comments in favor of fixing or flagging the root cause, and direct cross-cutting architectural decisions to ADRs (inspired by `@mattpocockuk`).
+- `code-review`: adds untrusted-content prompt-injection discipline, verifies checkout/ref integrity before running local checks, enforces directory-scoped `AGENTS.md`/`CLAUDE.md` rules (with repo precedence over the Quality Floor) and `Intent`/test-quality checks, and expands `references/checklists.md` with LLM context leakage, resource leaks, staleness-sensitive caching, and dependency install-script/supply-chain cues.
+- `code-review` and `code-review-plus`: ban unfinished cross-layer research when the code is in the repo, filter well-constrained intentional breakage covered by `Intent`, and add correctness/security checks for feature-gate leaks, local DevEx breakage, and non-atomic partial updates.
+
 ## [0.4.0] - 2026-11-30
 
 ### Added

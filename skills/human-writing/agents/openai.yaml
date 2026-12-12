@@ -1,0 +1,6 @@
+interface:
+  display_name: "Human Writing"
+  short_description: "Write, rewrite, or audit prose to sound human, without AI slop"
+
+policy:
+  allow_implicit_invocation: true

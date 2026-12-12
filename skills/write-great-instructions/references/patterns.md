@@ -17,7 +17,7 @@ Place each instruction where attach costs the least.
 
 ## Signal
 
-**Works:** one topic per heading; commands in backticks; depth stops at `h3`; earned headings use a familiar name.
+**Works:** one topic per heading; commands in backticks; depth stops at `h3`; high-cost rules (`Boundaries` / `NEVER`, `Done when`) at the top or bottom edge; earned headings use a familiar name.
 
 ```markdown
 ## Commands
@@ -30,6 +30,8 @@ Place each instruction where attach costs the least.
 **Anti-pattern: heading deeper than `h3`.** Why it fails: nested headings dilute which level governs; split the file instead.
 
 **Anti-pattern: creative section names.** `## Quality Assurance Verification Process` when `## Testing` is earned. Why it fails: the familiar name is the scan target; the creative name is noise. No required skeleton: omit the heading when the repo did not earn it.
+
+**Anti-pattern: critical guardrails buried in the middle.** Placing `NEVER` boundaries or `Done when` between long convention sections. Why it fails: attention concentrates at the start and end of always-on files; middle guardrails are skipped first.
 
 ## Observable or attachable
 
@@ -247,11 +249,35 @@ NEVER: edit paths outside `services/web/**`.
 
 **Anti-pattern: override by omission.** Why it fails: Codex still concatenates the parent; Devin still inherits it.
 
+## Enforce before prose
+
+**Works:** push mechanically checkable rules up the enforcement ladder (architecture/boundaries → strict types → linter rules that name the fix → automated tests) before keeping them as prompt prose. On legacy repos where a full sweep is not feasible in one PR, recommend a **ratchet** (block new violations or enforce on new and touched files while existing violations drain). While editing instruction files, flag these rules in a separate enforcement list instead of modifying application code or CI.
+
+```markdown
+# Enforcement recommendation (separate code task, not always-on prose):
+- Forbid `infra/` imports inside `domain/` via a linter boundary rule (with a ratchet on touched files) instead of a prose ban in `AGENTS.md`.
+```
+
+**Anti-pattern: prose rule for a linter job.** Adding "Never use `export default` in TSX" or "Never import `db` from `ui/`" to `AGENTS.md` when a type or linter rule can reject it deterministically. Why it fails: prose spends always-on tokens on every turn and still fails probabilistically.
+
 ## Ball of mud
 
-**Works:** when always-on is over budget, cut no-ops and move leftovers to glob/nested/skill — do not add another root line.
+**Works:** subtract before adding. When always-on is over budget or the user asks for an audit, classify existing rules before writing new lines and report the estimated line reduction:
+
+| Verdict | When | Action |
+| ------- | ---- | ------ |
+| **Delete** | No-op, stale, excuse for a hack, or duplicates code/environment | Remove the prose |
+| **Recommend enforcement** | Mechanically checkable via type, linter (with ratchet), or test | Report in a separate list; delete prose once enforced |
+| **Demote** | Domain convention, repeatable workflow, or on-demand reference | Move to glob/nested file, skill, or `docs/` |
+| **Keep** | Earns the always-on floor | Keep concise and observable |
+
+When an instruction rule contradicts the codebase or another rule, surface the conflict and ask before deleting: either the rule is stale (**Delete** or update) or the repo is mid-migration (rewrite as target + legacy exception, see [Capabilities over paths](#capabilities-over-paths)).
+
+When always-on is still over budget after triage (or a deeper trim is needed), ask the user via the harness's structured question tool before running an optional **empirical ablation eval** (comparing minimal root instructions against full instructions on isolated real tasks to see which contested rules actually earn their context).
 
 **Anti-pattern: error → add a root rule → repeat.** Why it fails: every new rule loads on every task; contradictions pile up. Add a rule only after the agent repeats the mistake.
+
+**Anti-pattern: excuse rule.** An always-on line that teaches the agent how to work around a hack or bug ("always call `resetCache()` twice because module X leaks state"). Why it fails: the agent propagates the hack into new code instead of fixing the root cause; flag the hack for a code fix or issue instead of canonizing it in instructions.
 
 **Anti-pattern: `/init` dump.** Why it fails: generated overviews and generic rules cost tokens and can lower task success. Emit what this repo proves.
 

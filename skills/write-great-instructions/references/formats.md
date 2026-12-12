@@ -90,7 +90,7 @@ Copy mirrors are last resort. When a copy exists, keep it verbatim with the cano
 
 ## Devin / Windsurf rules
 
-- **Path:** prefer `.devin/rules/*.md`. Legacy `.windsurf/rules/*.md`. Root `AGENTS.md` is also read (always-on at root; nested = glob `dir/**`; child inherits parent).
+- **Path:** prefer `.devin/rules/*.md`. Legacy `.windsurf/rules/*.md` and root `.windsurfrules` (migrate, do not grow). Root `AGENTS.md` is also read (always-on at root; nested = glob `dir/**`; child inherits parent).
 - **Frontmatter:** `trigger`: `always_on` / `glob` / `model_decision` / `manual`. `globs` when trigger is `glob`. `description` when `model_decision`.
 - **Body:** cap 12k characters per workspace rule; 6k global.
 - **Danger:** using nested `AGENTS.md` for a cross-cutting glob (`*.test.ts`) instead of a rule with `trigger: glob`.
