@@ -1,0 +1,6 @@
+interface:
+  display_name: "Plan Interview"
+  short_description: "Structured interview to clarify intent before planning"
+
+policy:
+  allow_implicit_invocation: false

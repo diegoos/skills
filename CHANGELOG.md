@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- `plan-interview`: *new skill* that interviews the user in structured rounds using the harness question tool to clarify intent, scope, and decisions as a complement to the harness's own planning flow (`metadata.version` → `0.1.0`), listed in the root `README.md`.
 - `human-writing`: *new skill* that writes, rewrites, or audits prose in English and Brazilian Portuguese so it reads like a real human without AI writing patterns (`metadata.version` → `0.1.0`), listed in the root `README.md`.
 - `tech-writing`: *new skill* that writes, rewrites, or reviews technical prose in a direct, controlled style based on ASD-STE100 for English and PTS for Brazilian Portuguese (`metadata.version` → `0.1.0`), listed in the root `README.md`.
 

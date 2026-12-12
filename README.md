@@ -18,6 +18,7 @@ Notable changes live in [CHANGELOG.md](CHANGELOG.md).
 | [make-skill](skills/make-skill/)                             | Writes or edits an AI agent skill so the agent follows the same process on every run.                                          |
 | [makefile-expert](skills/makefile-expert/)                   | Writes or reviews a GNU Make Makefile.                                                                                         |
 | [markdown-writer](skills/markdown-writer/)                   | Writes Markdown that people can scan and an agent can parse.                                                                   |
+| [plan-interview](skills/plan-interview/)                     | Interviews you in structured rounds to clarify intent, scope, and decisions before finalizing an implementation plan.          |
 | [sass-with-bem](skills/sass-with-bem/)                       | Writes Sass/SCSS so each component rule compiles to one BEM class.                                                             |
 | [tech-docs](skills/tech-docs/)                               | Writes minimal technical docs and ADRs without duplicating the code, and confirms cleanup of redundant docs.                   |
 | [tech-writing](skills/tech-writing/)                         | Writes, rewrites, or reviews technical prose in a direct, controlled style in English or Brazilian Portuguese.                 |
@@ -99,6 +100,7 @@ User-invoked only (`disable-model-invocation`). Call by name:
 /code-review-plus fix 2,3,6    → those Findings IDs
 /code-review-plus prune        → drop old docs/code-review review files (count first, then choose)
 /code-review-plus help         → explain how the skill works
+/plan-interview                → clarify a vague request, resolve open decisions, and align scope before writing a plan
 ```
 
 See [`code-review` vs `code-review-plus`](skills/code-review/README.md#code-review-vs-code-review-plus) to pick between the two review skills.
