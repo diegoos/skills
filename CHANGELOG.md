@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-12
+
 ### Added
 
 - `plan-interview`: *new skill* that interviews the user in structured rounds using the harness question tool to clarify intent, scope, and decisions as a complement to the harness's own planning flow (`metadata.version` → `0.1.0`), listed in the root `README.md`.
