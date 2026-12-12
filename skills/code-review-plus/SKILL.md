@@ -3,7 +3,7 @@ name: code-review-plus
 description: Reviews a PR or diff for bugs, security, and quality, and applies selected findings.
 disable-model-invocation: true
 metadata:
-  version: 0.8.0
+  version: 0.8.1
   author: "Diego Oliveira"
   tags:
     - code review
